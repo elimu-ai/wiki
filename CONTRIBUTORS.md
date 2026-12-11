@@ -18,6 +18,7 @@
 <img src="https://avatars.githubusercontent.com/u/16896956" width="80" /><br />Arvind<br />Web Development | <img src="https://avatars.githubusercontent.com/u/7117993" width="80" /><br />Dalton Craven<br />Web3 Development | <img src="https://avatars.githubusercontent.com/u/75578392" width="80" /><br />John Grimm<br />Web3 Development
 <img src="https://avatars.githubusercontent.com/u/23047698" width="80" /><br />Jairo<br />Web Development | [<img src="https://avatars.githubusercontent.com/u/4281969" width="80" />](https://github.com/tuancoltech)<br />Tuan Nguyen<br />Android Development | <img src="https://avatars.githubusercontent.com/u/29434041" width="80" /><br />Amal Jos<br />Engineering QA
 <img src="https://avatars.githubusercontent.com/u/1363884" width="80" /><br />Jaimin<br />Engineering QA | <img src="https://avatars.githubusercontent.com/u/87644499" width="80" /><br />Chiara Mazza<br />Linguistics | <img src="https://avatars.githubusercontent.com/u/866225" width="80" /><br />Sinu John<br />Android Development
+[<img src="https://avatars.githubusercontent.com/u/177473811?v=4" width="80" /><br />Ishan Nayak](https://github.com/ISHANX007)<br />Android Development | &nbsp; | &nbsp;
 
 ---
 
@@ -31,8 +32,6 @@
   <a href="https://elimu.ai">Website 🌐</a>
   &nbsp;•&nbsp;
   <a href="https://github.com/elimu-ai/wiki#readme">Wiki 📃</a>
-  &nbsp;•&nbsp;
-  <a href="https://github.com/orgs/elimu-ai/projects?query=is%3Aopen">Projects 👩🏽‍💻</a>
   &nbsp;•&nbsp;
   <a href="https://github.com/elimu-ai/wiki/milestones">Milestones 🎯</a>
   &nbsp;•&nbsp;
