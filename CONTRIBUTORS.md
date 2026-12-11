@@ -2,7 +2,7 @@
 
 &nbsp; | &nbsp; | &nbsp;
 :---: | :---: | :---:
-[<img src="https://avatars.githubusercontent.com/u/230118264?v=4" width="80" /><br />Amarjith Sah](https://github.com/amarjithkumar2007-wq)<br />Machine Learning | &nbsp; | &nbsp;
+[<img src="https://avatars.githubusercontent.com/u/230118264?v=4" width="80" /><br />Amarjith Sah](https://github.com/amarjithkumar2007-wq)<br />Machine Learning | [<img src="https://avatars.githubusercontent.com/u/177473811?v=4" width="80" /><br />Ishan Nayak](https://github.com/ISHANX007)<br />Android Development | &nbsp;
 [<img src="https://avatars.githubusercontent.com/u/205650786" width="80" /><br />@maksim-n-vinogradov](https://github.com/maksim-n-vinogradov)<br />Web Development | [<img src="https://avatars.githubusercontent.com/u/199647883" width="80" /><br />alaettin10](https://github.com/alaettin10)<br />Machine Learning | [<img src="https://avatars.githubusercontent.com/u/292322256" width="80" /><br />Aaqibhafeez Khan](https://github.com/Aaqibhafeezkhan)<br />Game Development
 [<img src="https://avatars.githubusercontent.com/u/43273583" width="80" /><br />@alexander-kuruvilla](https://github.com/alexander-kuruvilla)<br />Web Development | [<img src="https://avatars.githubusercontent.com/u/65708833" width="80" /><br />Sneha](https://github.com/SnehaHS65)<br />Web Development | [<img src="https://avatars.githubusercontent.com/u/137500548" width="80" /><br />Venkatesh Sangam](https://github.com/venkatesh2k3)<br />Web Development
 [<img src="https://avatars.githubusercontent.com/u/26824032" width="80" /><br />@tomaszsmy](https://github.com/tomaszsmy)<br />Web Development | [<img src="https://avatars.githubusercontent.com/u/8240025" width="80" /><br />@vrudas](https://github.com/vrudas)<br />Web Development | [<img src="https://avatars.githubusercontent.com/u/5686985" width="80" /><br />Harsh Acharya](https://github.com/hacharya)<br />Scaling & Distribution
@@ -18,7 +18,6 @@
 <img src="https://avatars.githubusercontent.com/u/16896956" width="80" /><br />Arvind<br />Web Development | <img src="https://avatars.githubusercontent.com/u/7117993" width="80" /><br />Dalton Craven<br />Web3 Development | <img src="https://avatars.githubusercontent.com/u/75578392" width="80" /><br />John Grimm<br />Web3 Development
 <img src="https://avatars.githubusercontent.com/u/23047698" width="80" /><br />Jairo<br />Web Development | [<img src="https://avatars.githubusercontent.com/u/4281969" width="80" />](https://github.com/tuancoltech)<br />Tuan Nguyen<br />Android Development | <img src="https://avatars.githubusercontent.com/u/29434041" width="80" /><br />Amal Jos<br />Engineering QA
 <img src="https://avatars.githubusercontent.com/u/1363884" width="80" /><br />Jaimin<br />Engineering QA | <img src="https://avatars.githubusercontent.com/u/87644499" width="80" /><br />Chiara Mazza<br />Linguistics | <img src="https://avatars.githubusercontent.com/u/866225" width="80" /><br />Sinu John<br />Android Development
-[<img src="https://avatars.githubusercontent.com/u/177473811?v=4" width="80" /><br />Ishan Nayak](https://github.com/ISHANX007)<br />Android Development | &nbsp; | &nbsp;
 
 ---
 
