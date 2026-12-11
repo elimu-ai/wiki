@@ -2,7 +2,7 @@
 
 &nbsp; | &nbsp; | &nbsp;
 :---: | :---: | :---:
-[<img src="https://avatars.githubusercontent.com/u/230118264?v=4" width="80" /><br />Amarjith Sah](https://github.com/amarjithkumar2007-wq)<br />Machine Learning | &nbsp; | &nbsp;
+[<img src="https://avatars.githubusercontent.com/u/230118264?v=4" width="80" /><br />Amarjith Sah](https://github.com/amarjithkumar2007-wq)<br />Machine Learning | [<img src="https://avatars.githubusercontent.com/u/177473811?v=4" width="80" /><br />Ishan Nayak](https://github.com/ISHANX007)<br />Android Development | &nbsp;
 [<img src="https://avatars.githubusercontent.com/u/205650786" width="80" /><br />@maksim-n-vinogradov](https://github.com/maksim-n-vinogradov)<br />Web Development | [<img src="https://avatars.githubusercontent.com/u/199647883" width="80" /><br />alaettin10](https://github.com/alaettin10)<br />Machine Learning | [<img src="https://avatars.githubusercontent.com/u/292322256" width="80" /><br />Aaqibhafeez Khan](https://github.com/Aaqibhafeezkhan)<br />Game Development
 [<img src="https://avatars.githubusercontent.com/u/43273583" width="80" /><br />@alexander-kuruvilla](https://github.com/alexander-kuruvilla)<br />Web Development | [<img src="https://avatars.githubusercontent.com/u/65708833" width="80" /><br />Sneha](https://github.com/SnehaHS65)<br />Web Development | [<img src="https://avatars.githubusercontent.com/u/137500548" width="80" /><br />Venkatesh Sangam](https://github.com/venkatesh2k3)<br />Web Development
 [<img src="https://avatars.githubusercontent.com/u/26824032" width="80" /><br />@tomaszsmy](https://github.com/tomaszsmy)<br />Web Development | [<img src="https://avatars.githubusercontent.com/u/8240025" width="80" /><br />@vrudas](https://github.com/vrudas)<br />Web Development | [<img src="https://avatars.githubusercontent.com/u/5686985" width="80" /><br />Harsh Acharya](https://github.com/hacharya)<br />Scaling & Distribution
@@ -31,8 +31,6 @@
   <a href="https://elimu.ai">Website 🌐</a>
   &nbsp;•&nbsp;
   <a href="https://github.com/elimu-ai/wiki#readme">Wiki 📃</a>
-  &nbsp;•&nbsp;
-  <a href="https://github.com/orgs/elimu-ai/projects?query=is%3Aopen">Projects 👩🏽‍💻</a>
   &nbsp;•&nbsp;
   <a href="https://github.com/elimu-ai/wiki/milestones">Milestones 🎯</a>
   &nbsp;•&nbsp;
